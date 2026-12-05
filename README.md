@@ -1,4 +1,4 @@
-# 🧙‍♂️ Fabric
+# 📜 Fabric
 
 Fabric is a Rust-implemented interpreted systems language combining an assembly-inspired execution model, Rust-like ownership concepts, C++-style operators, and Luau-like scripting ergonomics.
 
