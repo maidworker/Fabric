@@ -1,0 +1,7 @@
+name = "embers"
+version = "0.1.0"
+entry = "src/main.f"
+description = "Catch falling embers: ink window, brew drawing, rack tables, rand, track audio, strand worker, trace profiling, SIMD kernels from linear"
+
+[dependencies]
+linear = "^0.2.0"

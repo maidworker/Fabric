@@ -1,0 +1,6 @@
+name = "fos-smoke"
+version = "0.1.0"
+entry = "src/main.f"
+
+[dependencies]
+fos = { path = "../../packages/fos" }

@@ -1,0 +1,7 @@
+name = "fos"
+version = "0.1.0"
+entry = "src/runtime.f"
+description = "Freestanding FOS ABI layouts and desktop geometry primitives"
+license = "MIT"
+
+[dependencies]

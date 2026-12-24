@@ -1,0 +1,7 @@
+name = "linear"
+version = "0.2.0"
+entry = "src/lib.f"
+description = "Vec2, Vec3 and Mat4 math over raw f64 blocks, f32x4 SIMD forms (f3, f4, m4), and f32 column kernels for rack tables"
+license = "MIT"
+
+[dependencies]

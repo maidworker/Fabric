@@ -1,0 +1,7 @@
+name = "glyphs"
+version = "0.1.0"
+entry = "src/lib.f"
+description = "Bitmap text drawn from a raw::Block glyph table with brew::stamp"
+license = "MIT"
+
+[dependencies]
